@@ -1,6 +1,7 @@
 import { InstanceProviderType } from '@procivis/react-native-one-core';
 
 export interface WalletProviderConfiguration {
+  host: string;
   type: InstanceProviderType;
   url: string;
 }

@@ -1,3 +1,8 @@
+source 'git@gitlab.procivis.ch:procivis/podspecs.git'
+require 'json'
+
+package = JSON.parse(File.read(File.join(__dir__, '..', 'package.json')))
+
 # Resolve react_native_pods.rb with node to allow for hoisting
 def node_require(script)
   # Resolve script with node to allow for hoisting
@@ -66,4 +71,5 @@ end
 target 'Document Provider' do
   pod 'react-native-ultimate-config', :path => '../node_modules/react-native-ultimate-config'
   pod 'react-native-one-core', :path => '../node_modules/@procivis/react-native-one-core'
+  pod 'ProcivisOneCoreSwiftUI'
 end

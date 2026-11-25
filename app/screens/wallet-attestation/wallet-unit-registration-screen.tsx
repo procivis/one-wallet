@@ -219,7 +219,7 @@ const WalletUnitRegistrationScreen = () => {
         const registeredWalletUnit = await registerWalletUnit({
           provider: {
             type: config.walletProvider.type,
-            url: `${config.walletProvider.url}/ssi/wallet-provider/v1/${config.walletProvider.type}`,
+            url: config.walletProvider.url,
           },
           role: InstanceRole.WALLET,
         });
