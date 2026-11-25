@@ -29,10 +29,9 @@ const fetchWalletProviderConfig = async () => {
   }
 
   try {
-    const response = await fetch(
-      `${config.walletProvider.url}/ssi/wallet-provider/v1/${config.walletProvider.type}`,
-      { headers: { Accept: 'application/json' } },
-    );
+    const response = await fetch(config.walletProvider.url, {
+      headers: { Accept: 'application/json' },
+    });
     if (!response.ok) {
       throw new Error(`Error status: ${response.status}`);
     }

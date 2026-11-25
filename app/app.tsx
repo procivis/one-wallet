@@ -86,12 +86,12 @@ function App() {
   }, []);
 
   useEffect(() => {
-    if (!config.walletProvider?.url) {
+    if (!config.walletProvider?.host) {
       return;
     }
     configureNetInfo({
       reachabilityTest: () => Promise.resolve(true),
-      reachabilityUrl: config.walletProvider.url,
+      reachabilityUrl: config.walletProvider.host,
     });
   }, []);
 

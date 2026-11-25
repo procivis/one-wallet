@@ -15,6 +15,9 @@ declare module 'react-native-ultimate-config' {
     readonly SIGN8_ACCOUNT_ID?: string;
     readonly SIGN8_CLIENT_ID?: string;
     readonly SIGN8_CLIENT_SECRET?: string;
+    readonly WALLET_PROVIDER_HOST?: string;
+    readonly WALLET_PROVIDER_TYPE?: string;
+    readonly WALLET_PROVIDER_URL?: string;
   };
   const config: Readonly<Config>;
   export default config;
