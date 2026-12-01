@@ -304,46 +304,45 @@ const CredentialDetailScreen: FC = () => {
               style={styles.historyLog}
               testID="CredentialDetailScreen.credentials"
             >
-              {credential.schema.formats.map((format, index, { length }) => {
-                if (!credential.remainingBatchItemCount?.[format.format]) {
-                  return undefined;
-                }
-                return (
-                  <ListItemView
-                    accessory={
-                      <Badge
-                        value={credential.remainingBatchItemCount[
-                          format.format
-                        ].toString()}
-                      />
-                    }
-                    first={index === 0}
-                    icon={
-                      <View
-                        style={[
-                          styles.avatarPlaceholder,
-                          { backgroundColor: colorScheme.background },
-                        ]}
-                      >
-                        <Typography
-                          color={colorScheme.black}
-                          numberOfLines={1}
-                          preset="s/line-height-small"
-                          style={styles.avatarPlaceholderText}
+              {Object.keys(credential.remainingBatchItemCount).map(
+                (format, index, { length }) => {
+                  if (!credential.remainingBatchItemCount?.[format]) {
+                    return undefined;
+                  }
+                  return (
+                    <ListItemView
+                      accessory={
+                        <Badge
+                          value={credential.remainingBatchItemCount[
+                            format
+                          ].toString()}
+                        />
+                      }
+                      first={index === 0}
+                      icon={
+                        <View
+                          style={[
+                            styles.avatarPlaceholder,
+                            { backgroundColor: colorScheme.background },
+                          ]}
                         >
-                          {format.format
-                            .split(' ')[0]
-                            .split('_')[0]
-                            .substring(0, 3)}
-                        </Typography>
-                      </View>
-                    }
-                    key={format.format}
-                    label={format.format}
-                    last={index === length - 1}
-                  />
-                );
-              })}
+                          <Typography
+                            color={colorScheme.black}
+                            numberOfLines={1}
+                            preset="s/line-height-small"
+                            style={styles.avatarPlaceholderText}
+                          >
+                            {format.split(' ')[0].split('_')[0].substring(0, 3)}
+                          </Typography>
+                        </View>
+                      }
+                      key={format}
+                      label={format}
+                      last={index === length - 1}
+                    />
+                  );
+                },
+              )}
             </View>
           </View>
         )}
