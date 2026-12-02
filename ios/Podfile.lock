@@ -136,7 +136,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - ProcivisOneCore (1.143385.0)
+  - ProcivisOneCore (1.145017.0)
   - ProcivisOneCoreSwiftUI (1.143385.0):
     - ProcivisOneCore (>= 1.143385.0)
   - PromisesObjC (2.4.1)
@@ -1457,8 +1457,8 @@ PODS:
     - React-Core
   - react-native-nfc-manager (3.17.2):
     - React-Core
-  - react-native-one-core (1.143385.1):
-    - ProcivisOneCore (= 1.143385.0)
+  - react-native-one-core (1.145017.0):
+    - ProcivisOneCore (= 1.145017.0)
     - React-Core
   - react-native-safe-area-context (5.9.0):
     - hermes-engine
